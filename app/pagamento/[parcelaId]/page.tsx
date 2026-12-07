@@ -176,7 +176,6 @@ export default function PagamentoPage() {
             accept="image/*,application/pdf"
             onChange={handleArquivo}
             style={{ display: 'none' }}
-            capture="environment"
           />
 
           {preview ? (
